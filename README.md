@@ -1,4 +1,4 @@
-# Laptop Last Words
+# laptop-last-words-20261211
 
 Entry for [The Funniest One-Line Thing Your Laptop Said Before Dying](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 
